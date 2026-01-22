@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alquiler mensual de coche en Tenerife</title>
+
+  <!-- CSS -->
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  color: #2b2b2b;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #0f1e2e, #1f3a5f);
+  color: #ffffff;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  opacity: 0.9;
+}
+
+.price {
+  font-size: 2.1rem;
+  font-weight: 700;
+  margin: 25px 0;
+  color: #d4af37; /* oro sobrio */
+}
+
+/* BOTONES */
+.btn-primary,
+.btn-whatsapp {
+  background: #25d366;
+  color: #ffffff;
+  padding: 15px 28px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  display: inline-block;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover,
+.btn-whatsapp:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* SECCIONES */
+section {
+  padding: 45px 20px;
+  text-align: center;
+  background: #ffffff;
+}
+
+section:nth-of-type(even) {
+  background: #f4f6f8;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  color: #0f1e2e;
+}
+
+/* LISTAS */
+ul {
+  list-style: none;
+}
+
+ul li {
+  margin: 12px 0;
+  font-size: 1.05rem;
+}
+
+/* URGENCIA */
+.urgency {
+  background: #1f3a5f;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* CONTACTO */
+.phone {
+  margin-top: 15px;
+  font-size: 1rem;
+}
+
+.phone a {
+  color: #1f3a5f;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  font-size: 26px;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>¿NECESITAS COCHE YA?</h1>
+    <p class="subtitle">Alquiler mensual en Tenerife</p>
+    <p class="price">350 € / mes</p>
+    <a href="https://wa.me/34613294170" target="_blank" class="btn-primary">
+      Escríbenos por WhatsApp
+    </a>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section>
+    <h2>Simple y sin complicaciones</h2>
+    <ul>
+      <li>✔ Precio fijo</li>
+      <li>✔ Ideal para trabajar</li>
+      <li>✔ Entrega rápida</li>
+      <li>✔ sin preocupaciones de fallos</li>
+    </ul>
+  </section>
+
+  <!-- URGENCIA -->
+  <section class="urgency">
+    <p>📍 Unidades limitadas</p>
+    <p>Alta demanda en Tenerife</p>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contact">
+    <a 
+      href="https://wa.me/34613294170" 
+      target="_blank" 
+      class="btn-whatsapp">
+      📞 Contactar por WhatsApp
+    </a>
+
+    <p class="phone">
+      O llámanos: 
+      <a href="tel:+34613294170">+34 613 294 170</a>
+    </p>
+  </section>
+
+  <!-- BOTÓN WHATSAPP FIJO -->
+  <a 
+    href="https://wa.me/34613294170" 
+    target="_blank" 
+    class="whatsapp-float">
+    💬
+  </a>
+
+  <!-- JS -->
+  <script>
+    console.log("Landing cargada correctamente");
+  </script>
+
+</body>
+</html>
